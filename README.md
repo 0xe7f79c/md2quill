@@ -1,4 +1,9 @@
+<div style="text-align: center;">
+  <img src=".repo/icon.png" alt="Repository icon" width="120">
+</div>
+
 # md2quill
+
 A bridge between Markdown and Minecraft Book and Quills.<br>
 
 Intended usage (may change):
