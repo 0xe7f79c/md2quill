@@ -16,7 +16,8 @@ func main() {
 
 	args := flag.Args()
 	if len(args) < 1 {
-		panic("Error: Input markdown file required.")
+		fmt.Fprint(os.Stderr, "Unknown input. See -h for more info.")
+		os.Exit(1)
 	}
 
 	mdPath := args[0]
