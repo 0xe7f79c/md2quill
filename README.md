@@ -1,4 +1,4 @@
-<div style="text-align: center;">
+<div align="center">
   <img src=".repo/icon.png" alt="Repository icon" width="120">
 </div>
 
