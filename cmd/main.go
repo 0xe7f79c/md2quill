@@ -3,6 +3,7 @@ package main
 import (
 	"fmt"
 	"os"
+	"path/filepath"
 
 	flag "github.com/spf13/pflag"
 )
@@ -19,9 +20,9 @@ func main() {
 	}
 
 	mdPath := args[0]
-	fileExt := mdPath[len(mdPath)-2:]
+	fileExt := filepath.Ext(mdPath)
 
-	if fileExt != "md" {
+	if fileExt != ".md" {
 		fmt.Fprint(os.Stderr, "Invalid markdown file provided.\n")
 		os.Exit(1)
 	}
